@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GASTRO 130 Digital Menu</title>
+
+    <!-- Preload critical image -->
+    <link rel="preload" href="images/breakfast (1).webp" as="image" />
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#111111" />
+  </head>
+
+  <body>
+    <header>GASTRO 130 Restaurant & Bar 24/7</header>
+
+    <div class="categories" id="categories">
+      <button class="active" onclick="showMenu('breakfast', this)">
+        Breakfast
+      </button>
+      <button onclick="showMenu('gastro-signature', this)">
+        GASTRO Signature
+      </button>
+      <button onclick="showMenu('appetizers', this)">Appetizers</button>
+      <button onclick="showMenu('salad', this)">Salad</button>
+      <button onclick="showMenu('japanese-selection', this)">
+        Japanese Selection
+      </button>
+      <button onclick="showMenu('burger', this)">Burger-Pizza-Wrap</button>
+      <button onclick="showMenu('pastas', this)">Pastas</button>
+      <button onclick="showMenu('steak', this)">Steak</button>
+      <button onclick="showMenu('main-courses', this)">Main Courses</button>
+      <button onclick="showMenu('soups', this)">Soups</button>
+      <button onclick="showMenu('desserts', this)">Desserts</button>
+    </div>
+
+    <!-- Breakfast Section -->
+    <div class="menu-image breakfast active">
+      <img
+        src="images/breakfast (1).webp"
+        loading="eager"
+        alt="Breakfast Menu 1"
+      />
+      <img
+        src="images/breakfast (2).webp"
+        loading="eager"
+        alt="Breakfast Menu 2"
+      />
+    </div>
+
+    <!-- GASTRO Signature Section -->
+    <div class="menu-image gastro-signature">
+      <img
+        src="images/gastro-signature.webp?v=2"
+        loading="lazy"
+        alt="GASTRO Signature Menu"
+      />
+    </div>
+
+    <!-- Appetizers Section -->
+    <div class="menu-image appetizers">
+      <img
+        src="images/snacks (1).webp"
+        loading="lazy"
+        alt="Snack & Appetizers Menu 1"
+      />
+      <img
+        src="images/snacks (2).webp"
+        loading="lazy"
+        alt="Snack & Appetizers Menu 2"
+      />
+      <img
+        src="images/appetizers (1).webp"
+        loading="lazy"
+        alt="Snack & Appetizers Menu 3"
+      />
+      <img
+        src="images/appetizers (2).webp"
+        loading="lazy"
+        alt="Snack & Appetizers Menu 4"
+      />
+    </div>
+
+    <!-- Salad Section -->
+    <div class="menu-image salad">
+      <img
+        src="images/salads (1).webp"
+        loading="lazy"
+        alt="Salad Selection Menu 1"
+      />
+      <img
+        src="images/salads (2).webp"
+        loading="lazy"
+        alt="Salad Selection Menu 2"
+      />
+    </div>
+
+    <!-- Japanese Selection Section -->
+    <div class="menu-image japanese-selection">
+      <img
+        src="images/japanese-selection (1).webp"
+        loading="lazy"
+        alt="Japanese Selection Menu 1"
+      />
+      <img
+        src="images/japanese-selection (2).webp"
+        loading="lazy"
+        alt="Japanese Selection Menu 2"
+      />
+    </div>
+
+    <!-- Burger-Pizza-Wrap Section -->
+    <div class="menu-image burger">
+      <img
+        src="images/burger-pizza-wrap (1).webp"
+        loading="lazy"
+        alt="Burger Selection Menu"
+      />
+
+      <img
+        src="images/burger-pizza-wrap (2).webp"
+        loading="lazy"
+        alt="Wrap-Sandwich-Toasts Menu"
+      />
+      <img
+        src="images/burger-pizza-wrap (3).webp"
+        loading="lazy"
+        alt="Pizza Selection Menu 1"
+      />
+      <img
+        src="images/burger-pizza-wrap (4).webp"
+        loading="lazy"
+        alt="Pizza Selection Menu 2"
+      />
+    </div>
+
+    <!-- Pastas Section -->
+    <div class="menu-image pastas">
+      <img src="images/pasta (1).webp" loading="lazy" alt="Pasta Menu 1" />
+      <img src="images/pasta (2).webp" loading="lazy" alt="Pasta Menu 2" />
+    </div>
+
+    <!-- Steak Section -->
+    <div class="menu-image steak">
+      <img src="images/steak.webp" loading="lazy" alt="Steak Selection Menu" />
+    </div>
+
+    <!-- Soups Section -->
+    <div class="menu-image soups">
+      <img src="images/soup.webp" loading="lazy" alt="Soups Menu" />
+    </div>
+
+    <!-- Main Courses Section -->
+    <div class="menu-image main-courses">
+      <img
+        src="images/asian-main-course (1).webp"
+        loading="lazy"
+        alt="Main Courses Menu 1"
+      />
+      <img
+        src="images/asian-main-course (2).webp"
+        loading="lazy"
+        alt="Main Courses Menu 2"
+      />
+
+      <img
+        src="images/asian-main-course (3).webp"
+        loading="lazy"
+        alt="Asian Main Courses Menu 1"
+      />
+      <img
+        src="images/asian-main-course (4).webp"
+        loading="lazy"
+        alt="Asian Main Courses Menu 2"
+      />
+      <img
+        src="images/asian-main-course (5).webp"
+        loading="lazy"
+        alt="Asian Main Courses Menu 3"
+      />
+      <img
+        src="images/asian-main-course (6).webp"
+        loading="lazy"
+        alt="Asian Main Courses Menu 4"
+      />
+      <img
+        src="images/asian-main-course (7).webp"
+        loading="lazy"
+        alt="Asian Main Courses Menu 5"
+      />
+      <img
+        src="images/asian-main-course (8).webp"
+        loading="lazy"
+        alt="Asian Side Dishes"
+      />
+    </div>
+
+    <!-- Desserts Section -->
+    <div class="menu-image desserts">
+      <img src="images/desserts.webp" loading="lazy" alt="Desserts Menu" />
+    </div>
+
+    <!-- Ended -->
+    <script>
+      // Enable mouse drag scrolling for categories
+      const categoriesContainer = document.getElementById("categories");
+      let isDown = false;
+      let startX;
+      let scrollLeft;
+
+      if (categoriesContainer) {
+        categoriesContainer.addEventListener("mousedown", (e) => {
+          isDown = true;
+          categoriesContainer.style.cursor = "grabbing";
+          startX = e.pageX - categoriesContainer.offsetLeft;
+          scrollLeft = categoriesContainer.scrollLeft;
+        });
+
+        categoriesContainer.addEventListener("mouseleave", () => {
+          isDown = false;
+          categoriesContainer.style.cursor = "grab";
+        });
+
+        categoriesContainer.addEventListener("mouseup", () => {
+          isDown = false;
+          categoriesContainer.style.cursor = "grab";
+        });
+
+        categoriesContainer.addEventListener("mousemove", (e) => {
+          if (!isDown) return;
+          e.preventDefault();
+          const x = e.pageX - categoriesContainer.offsetLeft;
+          const walk = (x - startX) * 2; // Scroll speed multiplier
+          categoriesContainer.scrollLeft = scrollLeft - walk;
+        });
+
+        // Touch support for mobile
+        categoriesContainer.addEventListener("touchstart", (e) => {
+          isDown = true;
+          startX = e.touches[0].pageX - categoriesContainer.offsetLeft;
+          scrollLeft = categoriesContainer.scrollLeft;
+        });
+
+        categoriesContainer.addEventListener("touchend", () => {
+          isDown = false;
+        });
+
+        categoriesContainer.addEventListener("touchmove", (e) => {
+          if (!isDown) return;
+          const x = e.touches[0].pageX - categoriesContainer.offsetLeft;
+          const walk = (x - startX) * 2;
+          categoriesContainer.scrollLeft = scrollLeft - walk;
+        });
+      }
+
+      function showMenu(categoryClass, button) {
+        // Remove active class from all sections and buttons
+        document.querySelectorAll(".menu-image").forEach((section) => {
+          section.classList.remove("active");
+        });
+
+        document.querySelectorAll(".categories button").forEach((btn) => {
+          btn.classList.remove("active");
+        });
+
+        // Show selected menu section
+        const menuSection = document.querySelector(
+          ".menu-image." + categoryClass,
+        );
+        if (menuSection) {
+          menuSection.classList.add("active");
+        } else {
+          console.error("Menu section not found:", categoryClass);
+        }
+        if (button) button.classList.add("active");
+      }
+
+      // Register service worker for offline support
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("sw.js").catch(() => {});
+        });
+      }
+
+      // Initialize breakfast menu on load
+      window.addEventListener("DOMContentLoaded", () => {
+        const breakfastSection = document.querySelector(
+          ".menu-image.breakfast",
+        );
+        if (breakfastSection) {
+          breakfastSection.classList.add("active");
+        }
+      });
+    </script>
+  </body>
+</html>
